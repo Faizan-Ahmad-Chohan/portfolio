@@ -65,7 +65,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
         <div class="intro">
           <h1 class="statement">${escapeHtml(profile.statement)}</h1>
           <figure class="portrait">
-            <img src="${escapeHtml(profile.photo)}" alt="${escapeHtml(profile.photoAlt)}" decoding="async" />
+            <img src="${escapeHtml(import.meta.env.BASE_URL + profile.photo)}" alt="${escapeHtml(profile.photoAlt)}" decoding="async" />
           </figure>
           <p class="intro-meta">
             <span>${escapeHtml(profile.location)}</span>

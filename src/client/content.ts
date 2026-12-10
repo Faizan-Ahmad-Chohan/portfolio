@@ -30,7 +30,7 @@ export const profile = {
   contactLead: 'Have an internship, a small project, or a question?',
   contactNote: 'I answer within a day or two.',
   email: 'ashfaqfaizan18@gmail.com',
-  photo: '/portrait-cutout.webp',
+  photo: 'portrait-cutout.webp',
   photoAlt: 'Faizan Ahmad in a navy suit',
   links: [{ label: 'GitHub', href: 'https://github.com/Faizan-Ahmad-Chohan' }],
 }
