@@ -16,17 +16,52 @@ export type SkillGroup = {
   items: string[]
 }
 
+export type Capability = {
+  title: string
+  description: string
+  icon: string
+  visual?: boolean
+}
+
+export type Service = {
+  title: string
+  items: string[]
+}
+
+export type Note = {
+  title: string
+  summary: string
+  date: string
+  href: string
+}
+
 export const profile = {
   name: 'Faizan Ahmad',
   role: 'Computer science student',
   location: 'Bahawalpur, Pakistan',
   availability: 'Open to internships and small projects',
+  headline: ['BUILDING', 'REAL', 'SOFTWARE'],
   statement:
-    'I study computer science and build small apps with Python, Java and JavaScript.',
+    'A computer science student at The Islamia University of Bahawalpur, building Python, Java and web projects that solve real problems.',
   intro:
     'I study at The Islamia University of Bahawalpur. Most of what I know comes from daily practice: a hundred days of Python exercises, data structures in C++, and Java programs that keep their data in a database. I am looking for an internship or a small project where I can write real code with other people.',
+  bioHeading: 'I BUILD CODE & AI',
+  bioSub: 'CS STUDENT & BUILDER',
+  bioParagraphs: [
+    'I am a Computer Science student at The Islamia University of Bahawalpur. I work hands-on with Python, Java, C++ and JavaScript, and I enjoy turning a small idea into a working program.',
+    'My focus is practical software: desktop apps backed by SQL databases, small web apps shipped on Vercel, and Python scripts and automation that save time. I learn by building every day and by reading other people\u2019s code.',
+  ],
   workNote: 'Five projects, all 2026',
   skillNote: 'What I work with now',
+  capabilitiesEyebrow: 'CORE STRENGTHS',
+  capabilitiesHeading: 'UNLEASH YOUR POTENTIAL WITH OUR CAPABILITIES',
+  servicesEyebrow: 'WHAT I BUILD',
+  servicesHeading: 'SERVICES & SKILLS',
+  projectsEyebrow: 'FEATURED PROJECTS',
+  projectsHeading: 'EXPLORE FEATURED PORTFOLIO COLLECTION',
+  projectsSub: 'A handful of things I built while learning to write real software.',
+  notesEyebrow: 'BUILD LOGS',
+  notesHeading: 'LATEST NOTES & INSIGHTS',
   contactLead: 'Have an internship, a small project, or a question?',
   contactNote: 'I answer within a day or two.',
   email: 'ashfaqfaizan18@gmail.com',
@@ -40,7 +75,7 @@ export const projects: Project[] = [
     title: 'Student management system',
     summary: 'Student records in a Java program',
     detail:
-      'A desktop program to add students, keep their courses and mark them, with the records stored in a SQL database instead of inside the program. It was my first project where the data had to survive a restart, so I learned tables, queries and how Java talks to a database.',
+      'A desktop program to add students, keep their courses and marks, with the records stored in a SQL database instead of inside the program. It was my first project where the data had to survive a restart, so I learned tables, queries and how Java talks to a database.',
     tags: ['Java', 'SQL', 'JDBC'],
     year: '2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan',
@@ -50,7 +85,7 @@ export const projects: Project[] = [
     title: 'Database practice with Java',
     summary: 'Tables, queries and Java code that reads them',
     detail:
-      'Exercises that pair of Java and SQL: create tables, insert and change rows, then read the results back into objects. Each piece started as a small task in my coursework and grew into something I could run again.',
+      'Exercises that pair Java and SQL: create tables, insert and change rows, then read the results back into objects. Each piece started as a small task in my coursework and grew into something I could run again.',
     tags: ['Java', 'SQL'],
     year: '2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan',
@@ -105,5 +140,92 @@ export const skills: SkillGroup[] = [
       'Small web apps',
       'Writing code every day',
     ],
+  },
+]
+
+export const capabilities: Capability[] = [
+  {
+    title: 'Custom AI & Automation',
+    description:
+      'Python scripts, small AI helpers and workflow automation that remove repetitive work.',
+    icon: 'ai',
+  },
+  {
+    title: 'Full-Stack & Desktop Apps',
+    description:
+      'Java programs backed by SQL databases and small web apps shipped on Vercel.',
+    icon: 'code',
+  },
+  {
+    title: 'Clean & Practical UI',
+    description:
+      'Hand-written, responsive interfaces that stay readable on every screen.',
+    icon: 'layout',
+  },
+  {
+    title: 'Daily Practice',
+    description:
+      'Data structures, algorithms and steady, day-by-day improvement.',
+    icon: 'practice',
+    visual: true,
+  },
+]
+
+export const services: Service[] = [
+  {
+    title: 'AI & Automation Workflows',
+    items: [
+      'Python scripts that automate repetitive tasks',
+      'Small AI helpers and tooling',
+      'Data cleaning and simple pipelines',
+    ],
+  },
+  {
+    title: 'Python & Backend Systems',
+    items: [
+      'Python programs and small services',
+      'File handling, APIs and scripting',
+      'Backend logic for small apps',
+    ],
+  },
+  {
+    title: 'Java & Desktop Applications',
+    items: [
+      'Desktop apps with Java',
+      'SQL databases with JDBC',
+      'Tables, queries and data models',
+    ],
+  },
+  {
+    title: 'Web & Interactive Interfaces',
+    items: [
+      'Small web apps with HTML, CSS and JavaScript',
+      'Responsive, accessible layouts',
+      'Shipping on Vercel',
+    ],
+  },
+]
+
+export const notes: Note[] = [
+  {
+    title: 'Building my student management system',
+    summary:
+      'What I learned about tables, queries and keeping data alive across restarts.',
+    date: '2026',
+    href: 'https://github.com/Faizan-Ahmad-Chohan',
+  },
+  {
+    title: '100 days of Python: what I learned',
+    summary:
+      'From basics to functions, files and object-oriented code, one folder per day.',
+    date: 'Sep 2026',
+    href: 'https://github.com/Faizan-Ahmad-Chohan/100_days_ok_Python',
+  },
+  {
+    title: 'Shipping my first web app on Vercel',
+    summary:
+      'How a small app went from my laptop to a real address on the internet.',
+    date: 'Oct 2026',
+    href: 'https://firstapp-lools.vercel.app',
   },
 ]
