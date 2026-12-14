@@ -1,6 +1,6 @@
 # Portfolio
 
-A one-page portfolio for a full-stack engineer. Warm paper background, serif
+A one-page portfolio for a computer science student. Warm paper background, serif
 display type, a ruled list of projects, a toolkit section and a contact block.
 
 ## Run
