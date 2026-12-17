@@ -190,7 +190,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <footer class="site-footer">
     <div class="shell footer-inner">
       <p>© ${new Date().getFullYear()} ${escapeHtml(profile.name)}</p>
-      <p><a href="https://github.com/Faizan-Ahmad-Chohan" target="_blank" rel="noreferrer noopener">GitHub</a> · ${escapeHtml(profile.email)}</p>
+      <p><span class="footer-links">${profile.links.map((l) => `<a href="${escapeHtml(l.href)}"${external(l.href)}>${escapeHtml(l.label)}</a>`).join(' · ')}</span> · ${escapeHtml(profile.email)}</p>
     </div>
   </footer>
 `

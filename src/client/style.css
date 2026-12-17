@@ -725,6 +725,14 @@ button {
   color: var(--lime);
 }
 
+.footer-links a {
+  color: var(--lime);
+}
+
+.footer-links a:hover {
+  color: var(--lime-soft);
+}
+
 /* Reduced motion */
 
 @media (prefers-reduced-motion: reduce) {

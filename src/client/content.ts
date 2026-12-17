@@ -67,7 +67,11 @@ export const profile = {
   email: 'ashfaqfaizan18@gmail.com',
   photo: 'portrait-cutout.webp',
   photoAlt: 'Faizan Ahmad in a navy suit',
-  links: [{ label: 'GitHub', href: 'https://github.com/Faizan-Ahmad-Chohan' }],
+  links: [
+    { label: 'GitHub', href: 'https://github.com/Faizan-Ahmad-Chohan' },
+    { label: 'Instagram', href: 'https://www.instagram.com/the_real_faizan_ahmad' },
+    { label: 'TikTok', href: 'https://www.tiktok.com/@the.real.faizan.ahmad' },
+  ],
 }
 
 export const projects: Project[] = [
