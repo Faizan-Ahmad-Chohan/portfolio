@@ -39,31 +39,37 @@ export const profile = {
   name: 'Faizan Ahmad',
   role: 'Computer science student',
   location: 'Bahawalpur, Pakistan',
-  availability: 'Open to internships and small projects',
+  availability: 'Open to software internships · Bahawalpur / Remote',
   headline: ['BUILDING', 'REAL', 'SOFTWARE'],
   statement:
-    'A computer science student at The Islamia University of Bahawalpur, building Python, Java and web projects that solve real problems.',
+    'I\u2019m Faizan Ahmad, a Computer Science student at The Islamia University of Bahawalpur. I build practical software with Python, Java and the web \u2014 including an AI intrusion detection system, desktop apps backed by SQL databases, and small web apps shipped live.',
   intro:
     'I study at The Islamia University of Bahawalpur. Most of what I know comes from daily practice: a hundred days of Python exercises, data structures in C++, and Java programs that keep their data in a database. I am looking for an internship or a small project where I can write real code with other people.',
-  bioHeading: 'I BUILD CODE & AI',
-  bioSub: 'CS STUDENT & BUILDER',
+  bioHeading: 'CS STUDENT & BUILDER',
+  bioSub: 'ABOUT ME',
   bioParagraphs: [
-    'I am a Computer Science student at The Islamia University of Bahawalpur. I work hands-on with Python, Java, C++ and JavaScript, and I enjoy turning a small idea into a working program.',
-    'My focus is practical software: desktop apps backed by SQL databases, small web apps shipped on Vercel, and Python scripts and automation that save time. I learn by building every day and by reading other people\u2019s code.',
+    'I\u2019m a Computer Science student at The Islamia University of Bahawalpur, and I learn by building. I work hands-on with Python, Java, C++ and JavaScript, turning coursework into working programs instead of leaving it in notebooks.',
+    'My focus is practical software: an AI system that detects network intrusions, desktop applications backed by SQL databases, small web apps deployed where people can actually use them, and Python scripts that automate the boring parts. Right now I\u2019m looking for an internship or small project where I can build real things, get code reviewed, and learn how a team ships software.',
   ],
+  educationHeading: 'EDUCATION',
+  educationSchool: 'The Islamia University of Bahawalpur',
+  educationProgram: 'Computer Science',
+  educationNote:
+    'Focus areas: data structures and algorithms, database systems, and machine learning for security.',
   workNote: 'Five projects, all 2026',
   skillNote: 'What I work with now',
   capabilitiesEyebrow: 'CORE STRENGTHS',
-  capabilitiesHeading: 'UNLEASH YOUR POTENTIAL WITH OUR CAPABILITIES',
-  servicesEyebrow: 'WHAT I BUILD',
+  capabilitiesHeading: 'WHAT I BUILD',
+  servicesEyebrow: 'SERVICES',
   servicesHeading: 'SERVICES & SKILLS',
   projectsEyebrow: 'FEATURED PROJECTS',
-  projectsHeading: 'EXPLORE FEATURED PORTFOLIO COLLECTION',
+  projectsHeading: 'SELECTED WORK',
   projectsSub: 'A handful of things I built while learning to write real software.',
-  notesEyebrow: 'BUILD LOGS',
-  notesHeading: 'LATEST NOTES & INSIGHTS',
+  notesEyebrow: 'BUILD LOG',
+  notesHeading: 'NOTES FROM BUILDING',
   contactLead: 'Have an internship, a small project, or a question?',
-  contactNote: 'I answer within a day or two.',
+  contactNote:
+    'I\u2019m currently looking for a software internship and I\u2019m also open to small projects. I\u2019m based in Bahawalpur, Pakistan and open to remote work. Email is the fastest way to reach me \u2014 I usually reply within a day or two.',
   email: 'ashfaqfaizan18@gmail.com',
   photo: 'portrait-cutout.webp',
   photoAlt: 'Faizan Ahmad in a navy suit',
@@ -76,21 +82,21 @@ export const profile = {
 
 export const projects: Project[] = [
   {
-    title: 'Student management system',
-    summary: 'Student records in a Java program',
+    title: 'AI Intrusion Detection System',
+    summary: 'Machine learning that flags network attacks',
     detail:
-      'A desktop program to add students, keep their courses and marks, with the records stored in a SQL database instead of inside the program. It was my first project where the data had to survive a restart, so I learned tables, queries and how Java talks to a database.',
-    tags: ['Java', 'SQL', 'JDBC'],
+      'A system that reads network traffic records and decides whether each connection is normal or an attack \u2014 and if it is an attack, which family it belongs to (DoS, Probe, R2L or U2R) and where it sits in the cyber kill chain. Trained on the NSL-KDD dataset with leak-free preprocessing and models including Random Forest (0.967 precision, 2.7% false alarm rate), with alerts stored in SQLite and shown in a Windows desktop app that can also score live traffic from my laptop.',
+    tags: ['Python', 'scikit-learn', 'SQLite'],
     year: '2026',
-    href: 'https://github.com/Faizan-Ahmad-Chohan',
+    href: 'https://github.com/Faizan-Ahmad-Chohan/AI-IS-project',
     linkLabel: 'View on GitHub',
   },
   {
-    title: 'Database practice with Java',
-    summary: 'Tables, queries and Java code that reads them',
+    title: 'Student Management System',
+    summary: 'Student records in a Java program',
     detail:
-      'Exercises that pair Java and SQL: create tables, insert and change rows, then read the results back into objects. Each piece started as a small task in my coursework and grew into something I could run again.',
-    tags: ['Java', 'SQL'],
+      'A desktop application for managing student records \u2014 add students, courses and marks, all stored in a SQL database so the data survives a restart. This was my first project where persistence actually mattered, and it taught me how Java talks to a database through JDBC: designing tables, writing queries and handling results safely.',
+    tags: ['Java', 'SQL', 'JDBC'],
     year: '2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan',
     linkLabel: 'View on GitHub',
@@ -99,24 +105,24 @@ export const projects: Project[] = [
     title: '100 Days of Python',
     summary: 'A daily log of Python practice',
     detail:
-      'Scripts and small exercises from the 100 Days of Code bootcamp, one folder per day, from the basics to functions, files and object-oriented code. The log is still growing.',
+      'Scripts and small exercises from the 100 Days of Code bootcamp, one folder per day, from the basics to functions, files and object-oriented code. Less a single app, more proof I write code consistently. The log is still growing.',
     tags: ['Python'],
     year: 'Sep 2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan/100_days_ok_Python',
     linkLabel: 'Read the code',
   },
   {
-    title: 'Data structures in C++',
+    title: 'Data Structures in C++',
     summary: 'Common structures, written by hand',
     detail:
-      'My practice repository for data structures and algorithms in C++: arrays, linked lists, stacks, queues and trees, each one written and tested so I understand how it works inside.',
+      'Common data structures written by hand \u2014 arrays, linked lists, stacks, queues and trees \u2014 to understand how they work underneath instead of just calling a library. Each one is written and tested so I know what it does inside.',
     tags: ['C++', 'Algorithms'],
     year: 'Oct 2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan/c-work---datastructures-and-algorithms',
     linkLabel: 'Read the code',
   },
   {
-    title: 'First app',
+    title: 'First Web App',
     summary: 'My first web app, live on the internet',
     detail:
       'A small app built to learn how a web project goes from my laptop to a real address. It runs on Vercel, and it was the first time I shipped something that other people could open.',
@@ -130,18 +136,18 @@ export const projects: Project[] = [
 export const skills: SkillGroup[] = [
   {
     label: 'Languages',
-    items: ['Python', 'Java', 'C++', 'JavaScript', 'HTML and CSS'],
+    items: ['Python', 'Java', 'C++', 'JavaScript', 'HTML and CSS', 'SQL'],
   },
   {
     label: 'Tools',
-    items: ['Git and GitHub', 'VS Code', 'Vercel', 'SQL databases'],
+    items: ['Git and GitHub', 'VS Code', 'Vercel', 'SQLite', 'scikit-learn'],
   },
   {
     label: 'What I practise',
     items: [
       'Data structures and algorithms',
+      'Machine learning with real datasets',
       'Java with a database',
-      'Small web apps',
       'Writing code every day',
     ],
   },
@@ -149,21 +155,21 @@ export const skills: SkillGroup[] = [
 
 export const capabilities: Capability[] = [
   {
-    title: 'Custom AI & Automation',
+    title: 'AI & Machine Learning',
     description:
-      'Python scripts, small AI helpers and workflow automation that remove repetitive work.',
+      'Models trained on real datasets \u2014 like my intrusion detection system \u2014 evaluated honestly with precision, recall and false alarm rates, not accuracy alone.',
     icon: 'ai',
   },
   {
-    title: 'Full-Stack & Desktop Apps',
+    title: 'Desktop & Database Apps',
     description:
-      'Java programs backed by SQL databases and small web apps shipped on Vercel.',
+      'Java and Python applications backed by SQL databases, with proper tables, queries and data that persists.',
     icon: 'code',
   },
   {
-    title: 'Clean & Practical UI',
+    title: 'Python & Automation',
     description:
-      'Hand-written, responsive interfaces that stay readable on every screen.',
+      'Scripts that automate repetitive tasks \u2014 file handling, data cleaning and small tools that save real time.',
     icon: 'layout',
   },
   {
@@ -177,19 +183,19 @@ export const capabilities: Capability[] = [
 
 export const services: Service[] = [
   {
-    title: 'AI & Automation Workflows',
+    title: 'AI & Machine Learning',
     items: [
-      'Python scripts that automate repetitive tasks',
-      'Small AI helpers and tooling',
-      'Data cleaning and simple pipelines',
+      'Classification models with scikit-learn',
+      'Data cleaning and leak-free preprocessing',
+      'Honest evaluation: precision, recall, F1, false alarms',
     ],
   },
   {
-    title: 'Python & Backend Systems',
+    title: 'Python & Automation',
     items: [
-      'Python programs and small services',
+      'Python scripts that automate repetitive tasks',
       'File handling, APIs and scripting',
-      'Backend logic for small apps',
+      'Data cleaning and simple pipelines',
     ],
   },
   {
@@ -212,11 +218,11 @@ export const services: Service[] = [
 
 export const notes: Note[] = [
   {
-    title: 'Building my student management system',
+    title: 'Building an AI intrusion detection system',
     summary:
-      'What I learned about tables, queries and keeping data alive across restarts.',
+      'Training models on NSL-KDD, avoiding data leakage, and shipping the result as a desktop app.',
     date: '2026',
-    href: 'https://github.com/Faizan-Ahmad-Chohan',
+    href: 'https://github.com/Faizan-Ahmad-Chohan/AI-IS-project',
   },
   {
     title: '100 days of Python: what I learned',

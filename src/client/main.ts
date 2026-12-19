@@ -29,7 +29,7 @@ const navLinks = ['Home', 'About', 'Work']
 
 const links = [
   `<a class="nav-icon" href="https://github.com/Faizan-Ahmad-Chohan" target="_blank" rel="noreferrer noopener" aria-label="GitHub">GitHub</a>`,
-  `<a class="contact-pill" href="mailto:${escapeHtml(profile.email)}">Contact <span aria-hidden="true">→</span></a>`,
+  `<a class="contact-pill" href="#contact">Contact <span aria-hidden="true">→</span></a>`,
 ].join('')
 
 const projectCards = projects
@@ -110,8 +110,13 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <main id="top">
     <section class="hero" aria-label="Introduction">
       <div class="hero-inner">
+        <p class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>${escapeHtml(profile.availability)}</p>
         <h1 class="hero-title">${profile.headline.map((line) => `<span>${escapeHtml(line)}</span>`).join('')}</h1>
         <p class="hero-sub">${escapeHtml(profile.statement)}</p>
+        <div class="hero-actions">
+          <a class="hero-button hero-button-primary" href="#work">View my projects</a>
+          <a class="hero-button" href="https://github.com/Faizan-Ahmad-Chohan" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">→</span></a>
+        </div>
         <figure class="hero-visual">
           <span class="hero-shape hero-shape-lime" aria-hidden="true"></span>
           <span class="hero-shape hero-shape-violet" aria-hidden="true"></span>
@@ -130,6 +135,11 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
           </div>
           <div class="bio-right">
             ${profile.bioParagraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+            <div class="education">
+              <p class="eyebrow">${escapeHtml(profile.educationHeading)}</p>
+              <p class="education-line"><strong>${escapeHtml(profile.educationProgram)}</strong> · ${escapeHtml(profile.educationSchool)}</p>
+              <p class="education-note">${escapeHtml(profile.educationNote)}</p>
+            </div>
           </div>
         </div>
       </div>
@@ -177,7 +187,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       </div>
     </section>
 
-    <section class="contact" aria-labelledby="contact-heading">
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
       <div class="shell">
         <h2 id="contact-heading" class="contact-lead">${escapeHtml(profile.contactLead)}</h2>
         <a class="contact-email" href="mailto:${escapeHtml(profile.email)}">${escapeHtml(profile.email)}</a>
@@ -190,7 +200,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <footer class="site-footer">
     <div class="shell footer-inner">
       <p>© ${new Date().getFullYear()} ${escapeHtml(profile.name)}</p>
-      <p><span class="footer-links">${profile.links.map((l) => `<a href="${escapeHtml(l.href)}"${external(l.href)}>${escapeHtml(l.label)}</a>`).join(' · ')}</span> · ${escapeHtml(profile.email)}</p>
+      <p><span class="footer-links">${profile.links.map((l) => `<a href="${escapeHtml(l.href)}"${external(l.href)}>${escapeHtml(l.label)}</a>`).join(' · ')}</span> · <a href="mailto:${escapeHtml(profile.email)}">${escapeHtml(profile.email)}</a></p>
     </div>
   </footer>
 `
