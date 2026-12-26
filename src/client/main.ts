@@ -127,10 +127,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <div class="hero-slide hero-slide-card"><img src="${escapeHtml(import.meta.env.BASE_URL + 'firewatch-console.svg')}" alt="FireWatch Console, AI fire and smoke detection" decoding="async" /><span class="hero-slide-label">AI Fire &amp; Smoke Detection · 0.764 test mAP50</span></div>
             <div class="hero-slide hero-slide-card"><img src="${escapeHtml(import.meta.env.BASE_URL + 'ids-console-overview.svg')}" alt="IDSConsole overview, AI intrusion detection" decoding="async" /><span class="hero-slide-label">AI Intrusion Detection · 0.967 precision</span></div>
           </div>
-          
-          
-          
-          
+          <div class="hero-dots" role="tablist" aria-label="Hero slides"></div>
         </figure>
       </div>
     </section>
