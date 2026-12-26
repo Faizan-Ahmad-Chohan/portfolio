@@ -120,17 +120,17 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
           <a class="hero-button" href="https://github.com/Faizan-Ahmad-Chohan" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">→</span></a>
         </div>
         <figure class="hero-visual" id="hero-slider">
-          <span class="hero-shape hero-shape-lime" aria-hidden="true"></span>
-          <span class="hero-shape hero-shape-violet" aria-hidden="true"></span>
+          
+          
           <div class="hero-slides">
             <div class="hero-slide is-active"><img src="${escapeHtml(import.meta.env.BASE_URL + 'faizan-suit.svg')}" alt="Faizan Ahmad in a blue suit" decoding="async" /></div>
             <div class="hero-slide hero-slide-card"><img src="${escapeHtml(import.meta.env.BASE_URL + 'firewatch-console.svg')}" alt="FireWatch Console, AI fire and smoke detection" decoding="async" /><span class="hero-slide-label">AI Fire &amp; Smoke Detection · 0.764 test mAP50</span></div>
             <div class="hero-slide hero-slide-card"><img src="${escapeHtml(import.meta.env.BASE_URL + 'ids-console-overview.svg')}" alt="IDSConsole overview, AI intrusion detection" decoding="async" /><span class="hero-slide-label">AI Intrusion Detection · 0.967 precision</span></div>
           </div>
-          <button class="hero-arrow hero-arrow-prev" type="button" aria-label="Previous slide">‹</button>
-          <button class="hero-arrow hero-arrow-next" type="button" aria-label="Next slide">›</button>
-          <div class="hero-dots" role="tablist" aria-label="Hero slides"></div>
-          <span class="hero-accent" aria-hidden="true"></span>
+          
+          
+          
+          
         </figure>
       </div>
     </section>
