@@ -9,6 +9,8 @@ export type Project = {
   year: string
   href: string
   linkLabel: string
+  image?: string
+  imageAlt?: string
 }
 
 export type SkillGroup = {
@@ -42,7 +44,7 @@ export const profile = {
   availability: 'Open to software internships · Bahawalpur / Remote',
   headline: ['BUILDING', 'REAL', 'SOFTWARE'],
   statement:
-    'I\u2019m Faizan Ahmad, a Computer Science student at The Islamia University of Bahawalpur. I build practical software with Python, Java and the web \u2014 including an AI intrusion detection system, desktop apps backed by SQL databases, and small web apps shipped live.',
+    'I\u2019m Faizan Ahmad, a Computer Science student at The Islamia University of Bahawalpur. I build practical software with Python, Java and the web \u2014 including an AI intrusion detection system, a real-time fire & smoke detection console, desktop apps backed by SQL databases, and small web apps shipped live.',
   intro:
     'I study at The Islamia University of Bahawalpur. Most of what I know comes from daily practice: a hundred days of Python exercises, data structures in C++, and Java programs that keep their data in a database. I am looking for an internship or a small project where I can write real code with other people.',
   bioHeading: 'CS STUDENT & BUILDER',
@@ -56,7 +58,7 @@ export const profile = {
   educationProgram: 'Computer Science',
   educationNote:
     'Focus areas: data structures and algorithms, database systems, and machine learning for security.',
-  workNote: 'Five projects, all 2026',
+  workNote: 'Six projects, all 2026',
   skillNote: 'What I work with now',
   capabilitiesEyebrow: 'CORE STRENGTHS',
   capabilitiesHeading: 'WHAT I BUILD',
@@ -83,13 +85,27 @@ export const profile = {
 export const projects: Project[] = [
   {
     title: 'AI Intrusion Detection System',
-    summary: 'Machine learning that flags network attacks',
+    summary: 'A five-screen Windows SOC console for ML network defence',
     detail:
-      'A system that reads network traffic records and decides whether each connection is normal or an attack \u2014 and if it is an attack, which family it belongs to (DoS, Probe, R2L or U2R) and where it sits in the cyber kill chain. Trained on the NSL-KDD dataset with leak-free preprocessing and models including Random Forest (0.967 precision, 2.7% false alarm rate), with alerts stored in SQLite and shown in a Windows desktop app that can also score live traffic from my laptop.',
-    tags: ['Python', 'scikit-learn', 'SQLite'],
+      'IDSConsole turns network traffic into security telemetry: Overview, Alerts, Incidents, Predict and Live Capture in one native Windows desktop app. It classifies normal traffic and DoS, Probe, R2L and U2R attacks, maps detections to the cyber kill chain, correlates alerts with malware verdicts, scores CSV files and captures live laptop traffic. Built with leak-free NSL-KDD preprocessing and Random Forest models (0.967 precision, 2.7% false alarm rate), with SQLite-backed alert and incident data.',
+    tags: ['Python', 'scikit-learn', 'SQLite', 'Live capture', 'Windows desktop'],
     year: '2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan/AI-IS-project',
     linkLabel: 'View on GitHub',
+    image: 'ids-console-overview.svg',
+    imageAlt: 'IDSConsole Overview showing 8,111 alerts, 50 malware samples and 200 correlated incidents',
+  },
+  {
+    title: 'AI Fire & Smoke Detection',
+    summary: 'Real-time YOLO detection with a local alarm console',
+    detail:
+      'A team semester project that watches a webcam feed locally and detects fire and smoke with a custom-trained YOLO model. Detections above 0.55 confidence must hold for 10 consecutive frames before the alarm sounds, cutting one-frame false alarms. The FireWatch Console shows the annotated live feed, fire/smoke streaks, alarm silence controls and SQLite-backed evidence snapshots \u2014 no frame leaves the laptop. Final merged model: 0.764 test mAP50 (Fire 0.831, Smoke 0.697).',
+    tags: ['Python', 'YOLO', 'OpenCV', 'SQLite', 'Team project'],
+    year: '2026',
+    href: 'https://github.com/Faizan-Ahmad-Chohan/Fire-Detection',
+    linkLabel: 'View on GitHub',
+    image: 'firewatch-console.svg',
+    imageAlt: 'FireWatch Console showing a live fire detection warning with alarm controls',
   },
   {
     title: 'Student Management System',
@@ -140,7 +156,7 @@ export const skills: SkillGroup[] = [
   },
   {
     label: 'Tools',
-    items: ['Git and GitHub', 'VS Code', 'Vercel', 'SQLite', 'scikit-learn'],
+    items: ['Git and GitHub', 'VS Code', 'Vercel', 'SQLite', 'scikit-learn', 'YOLO', 'OpenCV'],
   },
   {
     label: 'What I practise',
@@ -157,7 +173,7 @@ export const capabilities: Capability[] = [
   {
     title: 'AI & Machine Learning',
     description:
-      'Models trained on real datasets \u2014 like my intrusion detection system \u2014 evaluated honestly with precision, recall and false alarm rates, not accuracy alone.',
+      'Models trained on real datasets \u2014 network intrusion detection and fire & smoke detection \u2014 evaluated honestly with precision, recall and false alarm rates, not accuracy alone.',
     icon: 'ai',
   },
   {

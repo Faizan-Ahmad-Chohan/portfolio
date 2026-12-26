@@ -368,6 +368,26 @@ button {
   transform: translateY(-2px);
 }
 
+.project-card-featured {
+  grid-column: span 2;
+}
+
+.project-image {
+  margin: -0.5rem -0.5rem 0.25rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #07111f;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+}
+
 .project-card-top {
   display: flex;
   align-items: center;
@@ -784,6 +804,10 @@ button {
   .projects-grid,
   .notes-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card-featured {
+    grid-column: auto;
   }
 
   .hero-visual {

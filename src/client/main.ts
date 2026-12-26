@@ -35,7 +35,8 @@ const links = [
 const projectCards = projects
   .map(
     (project) => `
-      <article class="project-card">
+      <article class="project-card${project.image ? ' project-card-featured' : ''}">
+        ${project.image ? `<figure class="project-image"><img src="${escapeHtml(import.meta.env.BASE_URL + project.image)}" alt="${escapeHtml(project.imageAlt ?? '')}" loading="eager" decoding="async" /></figure>` : ''}
         <div class="project-card-top">
           <span class="project-year">${escapeHtml(project.year)}</span>
           <ul class="project-tags">${project.tags.map((tag) => `<li>${escapeHtml(tag)}</li>`).join('')}</ul>
