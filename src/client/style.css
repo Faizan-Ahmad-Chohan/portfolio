@@ -912,26 +912,3 @@ header[id] {
 .hero-dot{width:.55rem;height:.55rem;border-radius:999px;border:0;background:rgba(255,255,255,.35);cursor:pointer;padding:0}
 .hero-dot.is-active{background:var(--lime);width:1.4rem}
 
-/* Project slides smaller, not zoomed */
-.hero-slide-card{display:grid;place-items:center}
-.hero-visual .hero-slide-card img{width:88%;height:auto;max-height:72%;object-fit:contain;border-radius:10px}
-.hero-slide-card .hero-slide-label{left:50%;transform:translateX(-50%);bottom:6%;white-space:nowrap;font-size:.72rem}
-
-/* First slide photo same cropped look as before */
-.hero-slide:first-child img{-webkit-mask-image:linear-gradient(to bottom,#000 86%,transparent 99%);mask-image:linear-gradient(to bottom,#000 86%,transparent 99%);object-position:center top}
-
-/* Yellow theme frame behind project cards */
-.hero-slide-card::before{content:"";position:absolute;inset:10% 4% 16% 4%;background:var(--lime);transform:rotate(-3deg);opacity:.9;border-radius:4px;z-index:0}
-.hero-slide-card::after{content:"";position:absolute;inset:13% 7% 13% 7%;background:var(--violet);transform:rotate(2.5deg);opacity:.45;border-radius:4px;z-index:0}
-.hero-slide-card img{position:relative;z-index:1}
-
-/* Card theme on every hero slide like original photo */
-.hero-slide::before{content:"";position:absolute;inset:4% 8% 8% 4%;background:var(--lime);transform:rotate(-6deg);opacity:.9;border-radius:2px;z-index:0}
-.hero-slide::after{content:"";position:absolute;inset:8% 4% 4% 8%;background:var(--violet);transform:rotate(4deg);opacity:.5;border-radius:2px;z-index:0}
-.hero-slide img{position:relative;z-index:1}
-
-/* Per-slide theme colors */
-.hero-slide:nth-child(2)::before{background:#ff7a1a}
-.hero-slide:nth-child(2)::after{background:#e11d48}
-.hero-slide:nth-child(3)::before{background:#22d3ee}
-.hero-slide:nth-child(3)::after{background:#a855f7}
