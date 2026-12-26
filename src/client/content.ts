@@ -88,7 +88,7 @@ export const projects: Project[] = [
     title: 'AI Intrusion Detection System',
     summary: 'A five-screen Windows SOC console for ML network defence',
     detail:
-      'IDSConsole turns network traffic into security telemetry: Overview, Alerts, Incidents, Predict and Live Capture in one native Windows desktop app. It classifies normal traffic and DoS, Probe, R2L and U2R attacks, maps detections to the cyber kill chain, correlates alerts with malware verdicts, scores CSV files and captures live laptop traffic. Built with leak-free NSL-KDD preprocessing and Random Forest models (0.967 precision, 2.7% false alarm rate), with SQLite-backed alert and incident data.',
+      'IDSConsole turns network traffic into security telemetry: Overview, Alerts, Incidents, Predict and Live Capture in one native Windows desktop app. It classifies normal traffic and DoS, Probe, R2L and U2R attacks, maps detections to the cyber kill chain, correlates alerts with malware verdicts, scores CSV files and captures live laptop traffic. Problem: raw traffic tells you nothing until it is too late. Solution: leak-free NSL-KDD preprocessing and Random Forest models (0.967 precision, 2.7% false alarm rate) in a native desktop console with SQLite-backed alerts. Impact: 8,111 alerts and 200 correlated incidents triaged in one screen instead of log files.',
     tags: ['Python', 'scikit-learn', 'SQLite', 'Live capture', 'Windows desktop'],
     year: '2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan/AI-IS-project',
@@ -100,7 +100,7 @@ export const projects: Project[] = [
     title: 'AI Fire & Smoke Detection',
     summary: 'Real-time YOLO detection with a local alarm console',
     detail:
-      'A team semester project that watches a webcam feed locally and detects fire and smoke with a custom-trained YOLO model. Detections above 0.55 confidence must hold for 10 consecutive frames before the alarm sounds, cutting one-frame false alarms. The FireWatch Console shows the annotated live feed, fire/smoke streaks, alarm silence controls and SQLite-backed evidence snapshots \u2014 no frame leaves the laptop. Final merged model: 0.764 test mAP50 (Fire 0.831, Smoke 0.697).',
+      'A team semester project that watches a webcam feed locally and detects fire and smoke with a custom-trained YOLO model. Detections above 0.55 confidence must hold for 10 consecutive frames before the alarm sounds, cutting one-frame false alarms. The FireWatch Console shows the annotated live feed, fire/smoke streaks, alarm silence controls and SQLite-backed evidence snapshots \u2014 no frame leaves the laptop. Challenge: smoke was the weak class (recall 0.611) because training data had 3x more fire boxes. I fine-tuned on 5,000+ extra smoke images, then weight-averaged both models. Impact: final merged model 0.764 test mAP50 (Fire 0.831, Smoke 0.697, smoke recall up to 0.657) — the best of both.',
     tags: ['Python', 'YOLO', 'OpenCV', 'SQLite', 'Team project'],
     year: '2026',
     href: 'https://github.com/Faizan-Ahmad-Chohan/Fire-Detection',
