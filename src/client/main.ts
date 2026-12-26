@@ -247,7 +247,7 @@ triggers.forEach((trigger) => {
     slides.forEach((el, k) => el.classList.toggle('is-active', k === i));
     dots.forEach((el, k) => el.classList.toggle('is-active', k === i));
   };
-  const restart = () => { window.clearInterval(timer); timer = window.setInterval(() => go(i + 1), 4000); };
+  const restart = () => { window.clearInterval(timer); };
   root.querySelector('.hero-arrow-prev')?.addEventListener('click', () => { go(i - 1); restart(); });
   root.querySelector('.hero-arrow-next')?.addEventListener('click', () => { go(i + 1); restart(); });
   let startX = 0;
