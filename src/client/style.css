@@ -916,3 +916,11 @@ header[id] {
 .hero-slide-card{display:grid;place-items:center}
 .hero-visual .hero-slide-card img{width:88%;height:auto;max-height:72%;object-fit:contain;border-radius:10px}
 .hero-slide-card .hero-slide-label{left:50%;transform:translateX(-50%);bottom:6%;white-space:nowrap;font-size:.72rem}
+
+/* First slide photo same cropped look as before */
+.hero-slide:first-child img{-webkit-mask-image:linear-gradient(to bottom,#000 86%,transparent 99%);mask-image:linear-gradient(to bottom,#000 86%,transparent 99%);object-position:center top}
+
+/* Yellow theme frame behind project cards */
+.hero-slide-card::before{content:"";position:absolute;inset:10% 4% 16% 4%;background:var(--lime);transform:rotate(-3deg);opacity:.9;border-radius:4px;z-index:0}
+.hero-slide-card::after{content:"";position:absolute;inset:13% 7% 13% 7%;background:var(--violet);transform:rotate(2.5deg);opacity:.45;border-radius:4px;z-index:0}
+.hero-slide-card img{position:relative;z-index:1}
