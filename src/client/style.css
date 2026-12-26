@@ -911,3 +911,8 @@ header[id] {
 .hero-dots{position:absolute;bottom:-1.4rem;left:50%;transform:translateX(-50%);display:flex;gap:.45rem;z-index:3}
 .hero-dot{width:.55rem;height:.55rem;border-radius:999px;border:0;background:rgba(255,255,255,.35);cursor:pointer;padding:0}
 .hero-dot.is-active{background:var(--lime);width:1.4rem}
+
+/* Project slides smaller, not zoomed */
+.hero-slide-card{display:grid;place-items:center}
+.hero-visual .hero-slide-card img{width:88%;height:auto;max-height:72%;object-fit:contain;border-radius:10px}
+.hero-slide-card .hero-slide-label{left:50%;transform:translateX(-50%);bottom:6%;white-space:nowrap;font-size:.72rem}
