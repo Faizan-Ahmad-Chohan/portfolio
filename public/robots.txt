@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faizan-ahmad-chohan.github.io/portfolio/sitemap.xml
