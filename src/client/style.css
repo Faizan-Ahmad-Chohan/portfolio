@@ -929,3 +929,9 @@ header[id] {
 .hero-slide::before{content:"";position:absolute;inset:4% 8% 8% 4%;background:var(--lime);transform:rotate(-6deg);opacity:.9;border-radius:2px;z-index:0}
 .hero-slide::after{content:"";position:absolute;inset:8% 4% 4% 8%;background:var(--violet);transform:rotate(4deg);opacity:.5;border-radius:2px;z-index:0}
 .hero-slide img{position:relative;z-index:1}
+
+/* Per-slide theme colors */
+.hero-slide:nth-child(2)::before{background:#ff7a1a}
+.hero-slide:nth-child(2)::after{background:#e11d48}
+.hero-slide:nth-child(3)::before{background:#22d3ee}
+.hero-slide:nth-child(3)::after{background:#a855f7}
