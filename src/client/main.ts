@@ -123,7 +123,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
           
           
           <div class="hero-slides">
-            <div class="hero-slide is-active"><img src="${escapeHtml(import.meta.env.BASE_URL + 'faizan-suit.svg')}" alt="Faizan Ahmad in a blue suit" decoding="async" /></div>
+            <div class="hero-slide is-active"><img src="${escapeHtml(import.meta.env.BASE_URL + profile.photo)}" alt="${escapeHtml(profile.photoAlt)}" decoding="async" /></div>
             <div class="hero-slide hero-slide-card"><img src="${escapeHtml(import.meta.env.BASE_URL + 'firewatch-console.svg')}" alt="FireWatch Console, AI fire and smoke detection" decoding="async" /><span class="hero-slide-label">AI Fire &amp; Smoke Detection · 0.764 test mAP50</span></div>
             <div class="hero-slide hero-slide-card"><img src="${escapeHtml(import.meta.env.BASE_URL + 'ids-console-overview.svg')}" alt="IDSConsole overview, AI intrusion detection" decoding="async" /><span class="hero-slide-label">AI Intrusion Detection · 0.967 precision</span></div>
           </div>
