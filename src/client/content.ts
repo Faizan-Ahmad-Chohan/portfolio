@@ -78,7 +78,7 @@ export const profile = {
   links: [
     { label: 'WhatsApp', href: 'https://wa.me/923288864428' },
     { label: 'GitHub', href: 'https://github.com/Faizan-Ahmad-Chohan' },
-    { label: 'Instagram', href: 'https://www.instagram.com/the_real_faizan_ahmad' },
+    { label: 'Instagram', href: 'https://www.instagram.com/faizan_.chohan' },
     { label: 'TikTok', href: 'https://www.tiktok.com/@the.real.faizan.ahmad' },
   ],
 }
